@@ -1376,8 +1376,11 @@
     "slug": "2026-mercedes-eqs-500-4matic",
     "type": "car",
     "tests": [
+      "weight",
       "acceleration",
-      "noise"
+      "noise",
+      "range",
+      "1000-km"
     ]
   },
   {
@@ -3456,6 +3459,7 @@
     "slug": "mazda-cx-6e",
     "type": "car",
     "tests": [
+      "banana",
       "weight",
       "acceleration",
       "noise"
@@ -4045,6 +4049,18 @@
     "type": "car",
     "tests": [
       "weight",
+      "range"
+    ]
+  },
+  {
+    "name": "MG4 Urban",
+    "slug": "mg4-urban",
+    "type": "car",
+    "tests": [
+      "banana",
+      "weight",
+      "acceleration",
+      "noise",
       "range"
     ]
   },
