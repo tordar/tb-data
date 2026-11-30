@@ -2826,6 +2826,15 @@
     ]
   },
   {
+    "name": "Hyundai Staria",
+    "slug": "hyundai-staria",
+    "type": "car",
+    "tests": [
+      "acceleration",
+      "noise"
+    ]
+  },
+  {
     "name": "ID Buzz 5 seater",
     "slug": "id-buzz-5-seater",
     "type": "van",
