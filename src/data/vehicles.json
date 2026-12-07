@@ -1372,6 +1372,14 @@
     ]
   },
   {
+    "name": "2026 Cupra Raval",
+    "slug": "2026-cupra-raval",
+    "type": "car",
+    "tests": [
+      "zero-mile"
+    ]
+  },
+  {
     "name": "2026 Mercedes EQS 500 4Matic",
     "slug": "2026-mercedes-eqs-500-4matic",
     "type": "car",
@@ -2219,6 +2227,15 @@
     ]
   },
   {
+    "name": "Cupra Raval",
+    "slug": "cupra-raval",
+    "type": "car",
+    "tests": [
+      "banana",
+      "range"
+    ]
+  },
+  {
     "name": "Cupra Tavascan",
     "slug": "cupra-tavascan",
     "type": "car",
@@ -2831,7 +2848,9 @@
     "type": "car",
     "tests": [
       "acceleration",
-      "noise"
+      "noise",
+      "range",
+      "1000-km"
     ]
   },
   {
@@ -3471,7 +3490,8 @@
       "banana",
       "weight",
       "acceleration",
-      "noise"
+      "noise",
+      "1000-km"
     ]
   },
   {
@@ -5503,6 +5523,14 @@
       "noise",
       "braking",
       "range",
+      "1000-km"
+    ]
+  },
+  {
+    "name": "Tesla Model S 85 2014",
+    "slug": "tesla-model-s-85-2014",
+    "type": "car",
+    "tests": [
       "1000-km"
     ]
   },
