@@ -5742,6 +5742,14 @@
     ]
   },
   {
+    "name": "Tesla Model Y L LR",
+    "slug": "tesla-model-y-l-lr",
+    "type": "car",
+    "tests": [
+      "range"
+    ]
+  },
+  {
     "name": "Tesla Model Y Long Range RWD",
     "slug": "tesla-model-y-long-range-rwd",
     "type": "car",
