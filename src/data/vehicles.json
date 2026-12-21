@@ -1400,6 +1400,14 @@
     ]
   },
   {
+    "name": "2026 Tesla Model Y L LR",
+    "slug": "2026-tesla-model-y-l-lr",
+    "type": "car",
+    "tests": [
+      "sunday"
+    ]
+  },
+  {
     "name": "2026 Tesla Model Y Standard",
     "slug": "2026-tesla-model-y-standard",
     "type": "car",
